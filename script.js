@@ -27,6 +27,3 @@ const runHackermanScript = async (message) => {
         await runHackermanScript(message[i])
     }
 })()
-
-
-
